@@ -5,7 +5,4 @@
 <p align="center">Interact with care / Preferably w2i unless with my friends</p>
 
 
-<p align="center">Pest and Infected fictkin</p>
-
-<p align="center">F/os : Infected , Null , Wallter , Melanie , Bive.(All ns, dbls can still interact)</p>
-
+<p align="center">Pest fictkin and Infected/Kasper yumeshipper</p>
