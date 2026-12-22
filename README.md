@@ -2,7 +2,7 @@
 
 <p align="center">𝑪𝑨𝑴𝑬𝑹𝑶𝑵 / 𝑻𝑨𝑹𝑶</p>
 
-<p align="center">Interact with care / Preferably w2i unless with my friends</p>
+<p align="center">Iwc , w2i unless with my friends , Ships dniucf</p>
 
 
 <p align="center">Pest fictkin and Infected/Kasper yumeshipper</p>
